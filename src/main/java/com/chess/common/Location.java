@@ -26,9 +26,13 @@ public class Location {
         return file == location.file &&
         Objects.equals(rank,location.rank);
     }
+    
     @Override
-    public int hashCode() {
-        return Objects.hash(file, rank);
+    public String toString() {
+        return "Location{" +
+                "file=" + file +
+                ", rank=" + rank +
+                '}';
     }
 
 }
