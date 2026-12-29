@@ -37,8 +37,8 @@ public class Square {
     @Override
     public String toString() {
         return "Square{" +
-                "location=" + location +
                 ", squareColor=" + squareColor +
+                ", location=" + location +
                 ", isOccupied=" + isOccupied +
                 '}';
     }

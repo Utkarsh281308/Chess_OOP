@@ -5,15 +5,16 @@ import com.chess.squares.Square;
 import com.chess.squares.SquareColor;
 
 public class Board {
-    Square[][] boardSquares = new Square[8][8];
+    private static final int BOARD_SIZE = 8;
+    Square[][] boardSquares = new Square[BOARD_SIZE][BOARD_SIZE];
 
     public Board() {
-        for (int i = 0; i < 8; i++) {
+        for (int i = 0; i < BOARD_SIZE; i++) {
             int column = 0;
             SquareColor squareColor = (i % 2 == 0) ? SquareColor.LIGHT : SquareColor.DARK;
 
             for (File file : File.values()) {
-                Square newSquare = new Square(new Location(file, i), squareColor);
+                Square newSquare = new Square(new Location(file, BOARD_SIZE - i), squareColor);
                 boardSquares[i][column] = newSquare;
                 squareColor = (squareColor == SquareColor.LIGHT) ? SquareColor.DARK : SquareColor.LIGHT;
                 column++;
